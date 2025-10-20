@@ -1,0 +1,44 @@
+.colorUno{
+
+    background-color: #911a27;
+
+}
+.colorDos{
+
+background-color: #365300;
+
+}
+.colorTres{
+
+    background-color: #6a851e;
+
+}
+
+.fuente {
+  font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+}
+
+.fondo{
+background-image: url("../img/fondo.gif");
+background-size: cover;
+background-position: top center;
+background-attachment: fixed;
+padding: 25%;
+}
+
+.letra{
+  font-size: 25px;
+}
+.btn.btn-primary{
+background-color:  #911a27;
+border-color: #911a27;
+color: white;
+}
+.btn.btn-primary:hover{
+background-color: #365300;
+border-color: #365300;
+color: white;
+}
